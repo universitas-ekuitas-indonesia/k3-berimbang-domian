@@ -1,0 +1,119 @@
+{
+  "fisher": {
+    "table_rows": [
+      "Low",
+      "Medium_or_High"
+    ],
+    "table_columns": [
+      "Incident",
+      "No_incident"
+    ],
+    "counts": [
+      [
+        4,
+        29
+      ],
+      [
+        28,
+        1536
+      ]
+    ],
+    "odds_ratio_cross_product": 7.566502463054187,
+    "p_value_fisher_two_sided": 0.003616380728398412,
+    "ci_method": "Wald log-odds interval, not conditional exact CI",
+    "ci95_low": 2.4931317230392467,
+    "ci95_high": 22.963872704492402
+  },
+  "logistic": [
+    {
+      "score": "full_54",
+      "n": 1597,
+      "events": 32,
+      "mean_score": 4.578967508522925,
+      "sample_sd_score": 0.5055112766847902,
+      "beta_per_sd": -0.29912195708340517,
+      "standard_error": 0.12152236311437975,
+      "odds_ratio_per_sd": 0.7414689765268431,
+      "ci95_low": 0.584322973560509,
+      "ci95_high": 0.9408773367265743,
+      "p_value_wald_two_sided": 0.013837434637742035,
+      "intercept": -3.9438766755349977,
+      "log_likelihood": -154.45285157529457,
+      "converged": true,
+      "estimator": "Unpenalized binomial GLM logit; model-based covariance; Wald normal CI",
+      "interpretation": "Retrospective association with a self-reported 2023 incident; survey in 2024"
+    },
+    {
+      "score": "reconstructed_locked_15",
+      "n": 1597,
+      "events": 32,
+      "mean_score": 4.582174911292006,
+      "sample_sd_score": 0.5145795024546664,
+      "beta_per_sd": -0.2993915821414488,
+      "standard_error": 0.12685128435364287,
+      "odds_ratio_per_sd": 0.7412690848601216,
+      "ci95_low": 0.578095886270338,
+      "ci95_high": 0.9504995091980397,
+      "p_value_wald_two_sided": 0.018266179219296075,
+      "intercept": -3.9425557027644387,
+      "log_likelihood": -154.58597661277486,
+      "converged": true,
+      "estimator": "Unpenalized binomial GLM logit; model-based covariance; Wald normal CI",
+      "interpretation": "Retrospective association with a self-reported 2023 incident; survey in 2024"
+    },
+    {
+      "score": "paper_reported_15_reference",
+      "n": 1597,
+      "events": 32,
+      "mean_score": 4.582174911292006,
+      "sample_sd_score": 0.5145795024546664,
+      "beta_per_sd": -0.2993915821414488,
+      "standard_error": 0.12685128435364287,
+      "odds_ratio_per_sd": 0.7412690848601216,
+      "ci95_low": 0.578095886270338,
+      "ci95_high": 0.9504995091980397,
+      "p_value_wald_two_sided": 0.018266179219296075,
+      "intercept": -3.9425557027644387,
+      "log_likelihood": -154.58597661277486,
+      "converged": true,
+      "estimator": "Unpenalized binomial GLM logit; model-based covariance; Wald normal CI",
+      "interpretation": "Retrospective association with a self-reported 2023 incident; survey in 2024"
+    }
+  ],
+  "primary_panel": [
+    "Q20",
+    "Q25",
+    "Q19",
+    "Q24",
+    "Q10",
+    "Q36",
+    "Q40",
+    "Q35",
+    "Q27",
+    "Q46",
+    "Q43",
+    "Q52",
+    "Q54",
+    "Q53",
+    "Q51"
+  ],
+  "reference_panel": [
+    "Q20",
+    "Q25",
+    "Q19",
+    "Q24",
+    "Q10",
+    "Q36",
+    "Q40",
+    "Q35",
+    "Q27",
+    "Q46",
+    "Q43",
+    "Q52",
+    "Q54",
+    "Q53",
+    "Q51"
+  ],
+  "reference_panel_note": "Provided by paper, used only to compare the reported retrospective association.",
+  "incident_not_used_for_selection": true
+}

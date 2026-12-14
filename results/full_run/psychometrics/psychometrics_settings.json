@@ -1,0 +1,62 @@
+{
+  "seed": 20261001,
+  "polychoric": {
+    "estimator": "two_step_empirical_thresholds_bounded_likelihood_rho",
+    "categories": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "threshold_pseudocount": 0.0,
+    "rho_bound": 0.999,
+    "quadrature_nodes": 192,
+    "likelihood_probability_floor": 1e-14,
+    "xatol": 1e-06,
+    "maxiter": 150,
+    "jobs": 2
+  },
+  "positive_definite": {
+    "method": "symmetric_eigenvalue_floor_then_diagonal_rescaling",
+    "eigenvalue_floor": 1e-06,
+    "panel_matrix": "repair_raw_panel_submatrix_separately"
+  },
+  "cfa": {
+    "estimator": "ML_discrepancy_on_polychoric_correlation_not_WLSMV",
+    "factor_variance": 1.0,
+    "cross_loadings": 0.0,
+    "correlated_residuals": false,
+    "positive_loadings": true,
+    "loading_bounds": [
+      1e-06,
+      2.0
+    ],
+    "residual_variance_bounds": [
+      1e-06,
+      5.0
+    ],
+    "latent_partial_z_bounds": [
+      -5.0,
+      5.0
+    ],
+    "start_loadings": [
+      0.6,
+      0.8,
+      0.95
+    ],
+    "start_factor_correlations": [
+      0.5,
+      0.8,
+      0.9
+    ],
+    "optimizer": "L-BFGS-B",
+    "maxiter": 3000,
+    "maxls": 50,
+    "ftol": 1e-11,
+    "gtol": 1e-06,
+    "chi_square_multiplier": "n_minus_1",
+    "srmr": "root_mean_square_lower_triangle_including_diagonal_of_R_minus_standardized_implied_R"
+  },
+  "verbose": true
+}

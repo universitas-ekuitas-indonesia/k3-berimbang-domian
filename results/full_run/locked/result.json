@@ -1,0 +1,98 @@
+{
+  "metrics": [
+    {
+      "model": "logistic_regression",
+      "accuracy": 0.9699624530663329,
+      "macro_f1": 0.9609697270061538,
+      "balanced_accuracy": 0.950836216839677,
+      "mcc": 0.9268044899683556,
+      "low_recall": 0.9230769230769231,
+      "low_n": 13,
+      "low_correct": 12,
+      "n_test": 799,
+      "best_params": "{\"C\": 1.0, \"class_weight\": null}"
+    },
+    {
+      "model": "random_forest",
+      "accuracy": 0.9749687108886108,
+      "macro_f1": 0.9779327538575567,
+      "balanced_accuracy": 0.9741038949516457,
+      "mcc": 0.9383411111668535,
+      "low_recall": 1.0,
+      "low_n": 13,
+      "low_correct": 13,
+      "n_test": 799,
+      "best_params": "{\"class_weight\": null, \"max_depth\": null, \"min_samples_leaf\": 3}"
+    },
+    {
+      "model": "xgboost",
+      "accuracy": 0.9712140175219024,
+      "macro_f1": 0.9499130765317817,
+      "balanced_accuracy": 0.9503870552745987,
+      "mcc": 0.9296629790397165,
+      "low_recall": 0.9230769230769231,
+      "low_n": 13,
+      "low_correct": 12,
+      "n_test": 799,
+      "best_params": "{\"learning_rate\": 0.1, \"max_depth\": 2, \"min_child_weight\": 1}"
+    }
+  ],
+  "panel_indices": [
+    19,
+    24,
+    18,
+    23,
+    9,
+    35,
+    39,
+    34,
+    26,
+    45,
+    42,
+    51,
+    53,
+    52,
+    50
+  ],
+  "panel_items": [
+    "Q20",
+    "Q25",
+    "Q19",
+    "Q24",
+    "Q10",
+    "Q36",
+    "Q40",
+    "Q35",
+    "Q27",
+    "Q46",
+    "Q43",
+    "Q52",
+    "Q54",
+    "Q53",
+    "Q51"
+  ],
+  "domain_counts": [
+    5,
+    6,
+    4
+  ],
+  "n_development": 798,
+  "n_validation": 799,
+  "best_params": {
+    "logistic_regression": {
+      "C": 1.0,
+      "class_weight": null
+    },
+    "random_forest": {
+      "class_weight": null,
+      "max_depth": null,
+      "min_samples_leaf": 3
+    },
+    "xgboost": {
+      "learning_rate": 0.1,
+      "max_depth": 2,
+      "min_child_weight": 1
+    }
+  },
+  "validation_evaluations_per_model": 1
+}

@@ -1,0 +1,22 @@
+test_balanced_selector_quota_and_transformation (test_integrity.DataAndSplitIntegrity.test_balanced_selector_quota_and_transformation) ... ok
+test_development_validation_cover_and_preserve_unit_proportions (test_integrity.DataAndSplitIntegrity.test_development_validation_cover_and_preserve_unit_proportions) ... ok
+test_outer_exact_coverage_once_each_repeat_five_overall (test_integrity.DataAndSplitIntegrity.test_outer_exact_coverage_once_each_repeat_five_overall) ... ok
+test_precomputed_split_reproduces_identically (test_integrity.DataAndSplitIntegrity.test_precomputed_split_reproduces_identically) ... ok
+test_source_counts_and_incident_table (test_integrity.DataAndSplitIntegrity.test_source_counts_and_incident_table) ... ok
+test_thresholds_without_premature_rounding (test_integrity.DataAndSplitIntegrity.test_thresholds_without_premature_rounding) ... ok
+test_cfa_gradient_against_independent_finite_difference_objective (test_integrity.StatisticalIntegrity.test_cfa_gradient_against_independent_finite_difference_objective) ... ok
+test_cfa_parameter_count_and_positive_definite_correlation (test_integrity.StatisticalIntegrity.test_cfa_parameter_count_and_positive_definite_correlation) ... ok
+test_fisher_and_wald_interval_against_independent_formulas (test_integrity.StatisticalIntegrity.test_fisher_and_wald_interval_against_independent_formulas) ... ok
+test_normal_quadrature_against_closed_form_quadrant (test_integrity.StatisticalIntegrity.test_normal_quadrature_against_closed_form_quadrant) ... ok
+test_ordinal_probabilities_conserve_marginals_with_empty_categories (test_integrity.StatisticalIntegrity.test_ordinal_probabilities_conserve_marginals_with_empty_categories) ... ok
+test_actual_fit_inputs_exclude_inner_and_outer_test (test_integrity.TrainingAndPredictionIntegrity.test_actual_fit_inputs_exclude_inner_and_outer_test) ... ok
+test_cache_signature_changes_for_data_labels_config_and_partition (test_integrity.TrainingAndPredictionIntegrity.test_cache_signature_changes_for_data_labels_config_and_partition) ... ok
+test_heldout_perturbation_cannot_change_tuning_or_selection (test_integrity.TrainingAndPredictionIntegrity.test_heldout_perturbation_cannot_change_tuning_or_selection) ... ok
+test_majority_vote_with_two_two_one_ties (test_integrity.TrainingAndPredictionIntegrity.test_majority_vote_with_two_two_one_ties) ... ok
+test_serialized_pipeline_predictions_match_export (test_integrity.TrainingAndPredictionIntegrity.test_serialized_pipeline_predictions_match_export) ... Locked panel evaluated model=logistic_regression macro-F1=0.150794
+ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.913s
+
+OK

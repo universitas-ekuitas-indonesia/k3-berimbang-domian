@@ -1,0 +1,43 @@
+{
+  "status": "PASS",
+  "reconstruction_id": "JTIIK_REANALYSIS_20261213_V1",
+  "comparison_tolerance_absolute": 1e-10,
+  "relative_tolerance": 0,
+  "ignored_metadata": [
+    "cache_metadata_sha256",
+    "created_at",
+    "data_path",
+    "directory",
+    "elapsed_seconds",
+    "execution_time",
+    "finished_utc",
+    "fit_and_score_seconds",
+    "generated_utc",
+    "output_dir",
+    "output_path",
+    "path",
+    "root_dir",
+    "seconds",
+    "source_path",
+    "source_psychometrics_dir",
+    "source_psychometrics_directory",
+    "started_utc",
+    "timestamp",
+    "validated_utc"
+  ],
+  "excluded_folders": [
+    "cache",
+    "execution",
+    "validation"
+  ],
+  "excluded_file": "run_provenance.json",
+  "reference_scientific_files": 142,
+  "candidate_scientific_files": 142,
+  "csv_files_compared": 79,
+  "json_files_compared": 63,
+  "maximum_absolute_scientific_numeric_difference": 0.0,
+  "fresh_validation_passed_checks": 16,
+  "fresh_validation_failed_checks": 0,
+  "fresh_validation_warning_checks": 0,
+  "external_cache_resumes": 0
+}

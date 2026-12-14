@@ -1,0 +1,318 @@
+{
+  "schema_version": "1.0.0",
+  "reconstruction_id": "JTIIK_REANALYSIS_20261213_V1",
+  "date": "2026-12-13",
+  "historical_parameters_recovered": false,
+  "primary_selector_fixed_before_model_results": "balanced_mi",
+  "policy": "Reconstruct published methods with disclosed choices; do not optimize agreement with paper numbers.",
+  "seed": 20261001,
+  "data": {
+    "path": "data/analysis_input.csv",
+    "manifest": "data/data_manifest.json",
+    "item_columns": [
+      "Q01",
+      "Q02",
+      "Q03",
+      "Q04",
+      "Q05",
+      "Q06",
+      "Q07",
+      "Q08",
+      "Q09",
+      "Q10",
+      "Q11",
+      "Q12",
+      "Q13",
+      "Q14",
+      "Q15",
+      "Q16",
+      "Q17",
+      "Q18",
+      "Q19",
+      "Q20",
+      "Q21",
+      "Q22",
+      "Q23",
+      "Q24",
+      "Q25",
+      "Q26",
+      "Q27",
+      "Q28",
+      "Q29",
+      "Q30",
+      "Q31",
+      "Q32",
+      "Q33",
+      "Q34",
+      "Q35",
+      "Q36",
+      "Q37",
+      "Q38",
+      "Q39",
+      "Q40",
+      "Q41",
+      "Q42",
+      "Q43",
+      "Q44",
+      "Q45",
+      "Q46",
+      "Q47",
+      "Q48",
+      "Q49",
+      "Q50",
+      "Q51",
+      "Q52",
+      "Q53",
+      "Q54"
+    ],
+    "target": "mean54 <=3.50:0; >3.50 and <=4.25:1; >4.25:2",
+    "holdout": "50:50 stratified by unit only",
+    "holdout_splitter": "sklearn train_test_split(test_size=0.5,stratify=unit,random_state=20261001)",
+    "outer_splitter": "RepeatedStratifiedKFold(n_splits=5,n_repeats=5,random_state=20261001)"
+  },
+  "ml": {
+    "seed": 20261001,
+    "n_jobs": 4,
+    "inner_folds": 3,
+    "outer_folds": 5,
+    "outer_repeats": 5,
+    "primary_selector": "balanced_mi",
+    "panel_size": 15,
+    "selector_methods": [
+      "balanced_mi",
+      "unconstrained_mi",
+      "l1_logistic",
+      "rfe_logistic",
+      "rf_importance",
+      "shap_xgboost",
+      "factor_communality"
+    ],
+    "models": [
+      "logistic_regression",
+      "random_forest",
+      "xgboost"
+    ],
+    "selector_options": {
+      "quota": [
+        5,
+        6,
+        4
+      ],
+      "mi_discrete_features": true,
+      "l1_C": 0.1,
+      "l1_max_iter": 5000,
+      "l1_class_weight": "balanced",
+      "rfe_C": 1.0,
+      "rfe_max_iter": 3000,
+      "rfe_step": 1,
+      "rfe_class_weight": "balanced",
+      "rf_n_estimators": 200,
+      "rf_max_depth": null,
+      "rf_min_samples_leaf": 1,
+      "rf_class_weight": "balanced_subsample",
+      "shap_n_estimators": 200,
+      "shap_max_depth": 3,
+      "shap_learning_rate": 0.1,
+      "shap_min_child_weight": 1,
+      "factor_components": 3,
+      "factor_max_iter": 1000,
+      "factor_tol": 0.0001
+    },
+    "comparison_evaluator": {
+      "n_estimators": 200,
+      "criterion": "gini",
+      "max_depth": null,
+      "min_samples_split": 2,
+      "min_samples_leaf": 1,
+      "max_features": "sqrt",
+      "bootstrap": true,
+      "class_weight": "balanced_subsample",
+      "n_jobs": 1
+    },
+    "model_specs": {
+      "logistic_regression": {
+        "fixed": {
+          "solver": "lbfgs",
+          "max_iter": 5000,
+          "tol": 0.0001,
+          "fit_intercept": true,
+          "warm_start": false
+        },
+        "grid": {
+          "C": [
+            0.1,
+            1.0,
+            10.0
+          ],
+          "class_weight": [
+            null,
+            "balanced"
+          ]
+        }
+      },
+      "random_forest": {
+        "fixed": {
+          "n_estimators": 200,
+          "criterion": "gini",
+          "min_samples_split": 2,
+          "max_features": "sqrt",
+          "bootstrap": true,
+          "oob_score": false,
+          "n_jobs": 1
+        },
+        "grid": {
+          "max_depth": [
+            null,
+            6,
+            12
+          ],
+          "min_samples_leaf": [
+            1,
+            3
+          ],
+          "class_weight": [
+            null,
+            "balanced_subsample"
+          ]
+        }
+      },
+      "xgboost": {
+        "fixed": {
+          "n_estimators": 200,
+          "objective": "multi:softprob",
+          "num_class": 3,
+          "eval_metric": "mlogloss",
+          "subsample": 1.0,
+          "colsample_bytree": 1.0,
+          "reg_alpha": 0.0,
+          "reg_lambda": 1.0,
+          "gamma": 0.0,
+          "max_bin": 256,
+          "tree_method": "hist",
+          "device": "cpu",
+          "n_jobs": 1,
+          "verbosity": 0
+        },
+        "grid": {
+          "max_depth": [
+            2,
+            4
+          ],
+          "learning_rate": [
+            0.05,
+            0.1
+          ],
+          "min_child_weight": [
+            1,
+            3
+          ]
+        }
+      }
+    },
+    "tuning_metric": "macro_f1",
+    "inner_shuffle": true,
+    "candidate_tie_break": "first in sklearn ParameterGrid order",
+    "oof_vote_tie_break": "mean probability among tied classes, then lowest class code",
+    "metric_class_order": [
+      0,
+      1,
+      2
+    ],
+    "zero_division": 0,
+    "selection_policy": "fit on each training partition; never on its test partition",
+    "shap_backend": "XGBoost native exact TreeSHAP, raw margins, all three classes"
+  },
+  "psychometrics": {
+    "seed": 20261001,
+    "polychoric": {
+      "estimator": "two_step_empirical_thresholds_bounded_likelihood_rho",
+      "categories": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "threshold_pseudocount": 0.0,
+      "rho_bound": 0.999,
+      "quadrature_nodes": 192,
+      "likelihood_probability_floor": 1e-14,
+      "xatol": 1e-06,
+      "maxiter": 150,
+      "jobs": 2
+    },
+    "positive_definite": {
+      "method": "symmetric_eigenvalue_floor_then_diagonal_rescaling",
+      "eigenvalue_floor": 1e-06,
+      "panel_matrix": "repair_raw_panel_submatrix_separately"
+    },
+    "cfa": {
+      "estimator": "ML_discrepancy_on_polychoric_correlation_not_WLSMV",
+      "factor_variance": 1.0,
+      "cross_loadings": 0.0,
+      "correlated_residuals": false,
+      "positive_loadings": true,
+      "loading_bounds": [
+        1e-06,
+        2.0
+      ],
+      "residual_variance_bounds": [
+        1e-06,
+        5.0
+      ],
+      "latent_partial_z_bounds": [
+        -5.0,
+        5.0
+      ],
+      "start_loadings": [
+        0.6,
+        0.8,
+        0.95
+      ],
+      "start_factor_correlations": [
+        0.5,
+        0.8,
+        0.9
+      ],
+      "optimizer": "L-BFGS-B",
+      "maxiter": 3000,
+      "maxls": 50,
+      "ftol": 1e-11,
+      "gtol": 1e-06,
+      "chi_square_multiplier": "n_minus_1",
+      "srmr": "root_mean_square_lower_triangle_including_diagonal_of_R_minus_standardized_implied_R"
+    },
+    "verbose": true
+  },
+  "criterion": {
+    "fisher_alternative": "two-sided",
+    "odds_ratio": "cross-product",
+    "odds_ratio_ci": "Wald log-odds, normal z=1.959963984540054",
+    "logistic": "unpenalized binomial GLM; sample-SD standardized score; model-based covariance; Wald CI",
+    "incident_not_used_for_selector_or_model_tuning": true
+  },
+  "interpretation_limits": [
+    "Internally constructed survey profile, not accident prediction",
+    "Computationally separated validation, historically reused data",
+    "CFA ML on polychoric correlation; not robust WLSMV"
+  ],
+  "runtime": {
+    "python": "3.13.5",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "packages": {
+      "numpy": "2.3.5",
+      "pandas": "2.2.3",
+      "scipy": "1.17.0",
+      "scikit-learn": "1.8.0",
+      "xgboost-cpu": "3.1.3",
+      "shap": "0.50.0",
+      "statsmodels": "0.14.6",
+      "joblib": "1.5.3",
+      "openpyxl": "3.1.5"
+    },
+    "blas_threads": 1,
+    "model_threads": 1,
+    "candidate_jobs": 4,
+    "difference_from_paper": "CPU XGBoost wheel at same 3.1.3; SciPy analytic-gradient CFA instead of unspecified PyTorch implementation. Native exact TreeSHAP used with SHAP cross-check."
+  }
+}

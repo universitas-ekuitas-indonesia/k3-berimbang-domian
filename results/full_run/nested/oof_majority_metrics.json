@@ -1,0 +1,95 @@
+[
+  {
+    "model": "logistic_regression",
+    "accuracy": 0.9643080776455855,
+    "macro_f1": 0.9349531455283385,
+    "balanced_accuracy": 0.941479058838472,
+    "mcc": 0.9138894033218383,
+    "low_recall": 0.9090909090909091,
+    "low_n": 33,
+    "low_correct": 30,
+    "n_test": 1597,
+    "tie_count": 0,
+    "minimum_predictions_per_row": 5,
+    "maximum_predictions_per_row": 5,
+    "confusion_matrix": [
+      [
+        30,
+        3,
+        0
+      ],
+      [
+        4,
+        385,
+        20
+      ],
+      [
+        0,
+        30,
+        1125
+      ]
+    ]
+  },
+  {
+    "model": "random_forest",
+    "accuracy": 0.9586725109580463,
+    "macro_f1": 0.9264166994968838,
+    "balanced_accuracy": 0.9052332617124793,
+    "mcc": 0.8990535955820919,
+    "low_recall": 0.8181818181818182,
+    "low_n": 33,
+    "low_correct": 27,
+    "n_test": 1597,
+    "tie_count": 0,
+    "minimum_predictions_per_row": 5,
+    "maximum_predictions_per_row": 5,
+    "confusion_matrix": [
+      [
+        27,
+        6,
+        0
+      ],
+      [
+        1,
+        377,
+        31
+      ],
+      [
+        0,
+        28,
+        1127
+      ]
+    ]
+  },
+  {
+    "model": "xgboost",
+    "accuracy": 0.9599248591108328,
+    "macro_f1": 0.9299137997684789,
+    "balanced_accuracy": 0.9264880731873397,
+    "mcc": 0.9026601277728822,
+    "low_recall": 0.8787878787878788,
+    "low_n": 33,
+    "low_correct": 29,
+    "n_test": 1597,
+    "tie_count": 1,
+    "minimum_predictions_per_row": 5,
+    "maximum_predictions_per_row": 5,
+    "confusion_matrix": [
+      [
+        29,
+        4,
+        0
+      ],
+      [
+        3,
+        379,
+        27
+      ],
+      [
+        0,
+        30,
+        1125
+      ]
+    ]
+  }
+]

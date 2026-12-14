@@ -1,0 +1,19 @@
+{
+  "status": "passed",
+  "cdf_vs_adaptive_quadrature_max_absolute_error": 7.893685705084863e-14,
+  "cfa_gradient_vs_central_difference_max_absolute_error": 2.5173953893675716e-10,
+  "known_covariance_cfa_discrepancy": 2.9274360713316128e-12,
+  "synthetic_correlation_expected": 0.65,
+  "synthetic_correlation_estimated": 0.653895992590272,
+  "positive_definite_repair_test": {
+    "method": "eigenvalue_floor_then_diagonal_rescaling",
+    "eigenvalue_floor_before_rescaling": 1e-06,
+    "minimum_eigenvalue_before": -0.32377392028569996,
+    "minimum_eigenvalue_after": 8.941142057294904e-07,
+    "eigenvalues_modified": 1,
+    "frobenius_change": 0.41416316175902324,
+    "maximum_absolute_change": 0.19809139410432797,
+    "condition_number_after": 2220468.3141774465
+  },
+  "note": "All synthetic inputs in this self-test are unit-test fixtures, not research data."
+}

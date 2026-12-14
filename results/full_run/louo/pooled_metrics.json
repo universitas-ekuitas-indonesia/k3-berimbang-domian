@@ -1,0 +1,30 @@
+{
+  "pooled_metrics": {
+    "accuracy": 0.9574201628052599,
+    "macro_f1": 0.9358919221203269,
+    "balanced_accuracy": 0.9113100971291681,
+    "mcc": 0.8953417307356598,
+    "low_recall": 0.8484848484848485,
+    "low_n": 33,
+    "low_correct": 28,
+    "n_test": 1597,
+    "confusion_matrix": [
+      [
+        28,
+        4,
+        1
+      ],
+      [
+        0,
+        371,
+        38
+      ],
+      [
+        0,
+        25,
+        1130
+      ]
+    ]
+  },
+  "note": "Unit-level result details retained by authors for restricted verification."
+}

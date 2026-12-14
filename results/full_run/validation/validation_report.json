@@ -1,0 +1,219 @@
+{
+  "validated_utc": "2026-12-13T10:22:40.401769+00:00",
+  "reconstruction_id": "JTIIK_REANALYSIS_20261213_V1",
+  "overall_status": "PASS",
+  "passed_checks": 16,
+  "failed_checks": 0,
+  "warning_checks": 0,
+  "checks": [
+    {
+      "id": "V01",
+      "check": "Input identity, target boundaries and partitions",
+      "status": "PASS",
+      "detail": {
+        "n": 1597,
+        "items": 54,
+        "class_counts": [
+          33,
+          409,
+          1155
+        ],
+        "boundary_3_50_count": 2,
+        "development": 798,
+        "validation": 799,
+        "analytical_data_sha256": "d4284495126c274154ce386ea573b3c3c768afcd878e5d3e51b476d951d8ca95",
+        "raw_source_identity_note": "Original Excel identities are recorded in the manifest; this check verifies the packaged analytical bytes."
+      }
+    },
+    {
+      "id": "V02",
+      "check": "Pinned environment and stage/config/source provenance",
+      "status": "PASS",
+      "detail": {
+        "python": "3.13.5",
+        "packages": {
+          "numpy": "2.3.5",
+          "pandas": "2.2.3",
+          "scipy": "1.17.0",
+          "scikit-learn": "1.8.0",
+          "xgboost-cpu": "3.1.3",
+          "shap": "0.50.0",
+          "statsmodels": "0.14.6",
+          "joblib": "1.5.3",
+          "openpyxl": "3.1.5"
+        },
+        "completed_stages": 7,
+        "config_sha256": "93dcd2f13dd7de5b1a296a6a874718c08976ee1337b603c5b3cab7dc26ee8666"
+      }
+    },
+    {
+      "id": "V03",
+      "check": "Seven selectors: coverage, train-only fitting and independent metrics",
+      "status": "PASS",
+      "detail": {
+        "selector_evaluations": 175,
+        "predictions": 55895,
+        "training_only_audit_records": 175
+      }
+    },
+    {
+      "id": "V04",
+      "check": "Nested CV: coverage and independent per-fold/summary metrics",
+      "status": "PASS",
+      "detail": {
+        "nested_evaluations": 75,
+        "predictions": 23955,
+        "predictions_per_respondent_per_model": 5
+      }
+    },
+    {
+      "id": "V05",
+      "check": "Nested inner folds exclude every corresponding outer-test row",
+      "status": "PASS",
+      "detail": {
+        "inner_selection_records": 225,
+        "held_out_rows_present_in_training": 0,
+        "deterministic_split_order_verified": true
+      }
+    },
+    {
+      "id": "V06",
+      "check": "Locked-panel inner folds exclude all validation respondents",
+      "status": "PASS",
+      "detail": {
+        "inner_selection_records": 9,
+        "held_out_rows_present_in_training": 0,
+        "deterministic_split_order_verified": true
+      }
+    },
+    {
+      "id": "V07",
+      "check": "LOUO inner folds exclude the held-out unit",
+      "status": "PASS",
+      "detail": {
+        "inner_selection_records": 21,
+        "held_out_rows_present_in_training": 0,
+        "deterministic_split_order_verified": true
+      }
+    },
+    {
+      "id": "V08",
+      "check": "Nested grid completeness and best-parameter argmax",
+      "status": "PASS",
+      "detail": {
+        "candidate_rows": 650,
+        "inner_fold_fits": 1950,
+        "best_parameter_selections_verified": 75
+      }
+    },
+    {
+      "id": "V09",
+      "check": "Locked grid completeness and best-parameter argmax",
+      "status": "PASS",
+      "detail": {
+        "candidate_rows": 26,
+        "inner_fold_fits": 78,
+        "best_parameter_selections_verified": 3
+      }
+    },
+    {
+      "id": "V10",
+      "check": "LOUO grid completeness and best-parameter argmax",
+      "status": "PASS",
+      "detail": {
+        "candidate_rows": 84,
+        "inner_fold_fits": 252,
+        "best_parameter_selections_verified": 7
+      }
+    },
+    {
+      "id": "V11",
+      "check": "OOF majority votes, tie handling and independent metrics",
+      "status": "PASS",
+      "detail": {
+        "aggregated_predictions": 4791,
+        "tie_count_all_models": 1,
+        "independent_vote_and_metric_recomputation": true
+      }
+    },
+    {
+      "id": "V12",
+      "check": "Locked metrics, frozen panel and serialized-model replay",
+      "status": "PASS",
+      "detail": {
+        "validation_predictions": 2397,
+        "serialized_models_replayed": 3,
+        "maximum_probability_difference": 0.0,
+        "model_refits_during_verification": 0
+      }
+    },
+    {
+      "id": "V13",
+      "check": "LOUO coverage, exclusion and independent metrics",
+      "status": "PASS",
+      "detail": {
+        "held_out_units": 7,
+        "predictions": 1597,
+        "pooled_metrics_independently_recomputed": true
+      }
+    },
+    {
+      "id": "V14",
+      "check": "TreeSHAP additivity, model replay and SHAP TreeExplainer cross-check",
+      "status": "PASS",
+      "detail": {
+        "native_additivity_max_error": 4.291534423828125e-06,
+        "treeexplainer_crosscheck_rows": 30,
+        "treeexplainer_max_difference": 0.0,
+        "shap_version": "0.50.0",
+        "model_refits_during_verification": 0
+      }
+    },
+    {
+      "id": "W_PD_REPAIR",
+      "check": "Positive-definite repair magnitude and conditioning",
+      "status": "INFO",
+      "detail": {
+        "maximum_absolute_correlation_change": 0.0063293536773306736,
+        "maximum_condition_number": 42560312.77787802,
+        "raw_matrices_requiring_repair": 2,
+        "audit_flags": {
+          "max_absolute_change_threshold": 0.01,
+          "condition_number_threshold": 100000000.0
+        }
+      }
+    },
+    {
+      "id": "V15",
+      "check": "CFA convergence, feasible covariance matrices and PD-repair diagnostics",
+      "status": "PASS",
+      "detail": {
+        "cfa_fits": 8,
+        "converged": 8,
+        "boundary_models": 0,
+        "interpretation": "Convergence is a numerical property; fit indices remain descriptive, not robust WLSMV."
+      }
+    },
+    {
+      "id": "V16",
+      "check": "Independent descriptive SD and external-criterion counts",
+      "status": "PASS",
+      "detail": {
+        "sample_SD": 0.5055112766847902,
+        "incident_contingency_table": [
+          [
+            4,
+            29
+          ],
+          [
+            28,
+            1536
+          ]
+        ],
+        "odds_ratio": 7.566502463054187
+      }
+    }
+  ],
+  "scope": "Computational integrity, leakage audit records, saved-model replay, and numerical consistency; no new tuning or refitting.",
+  "scientific_limit": "Passing this audit does not establish equivalence to missing historical code, independent validation, prospective prediction, or psychometric replacement validity."
+}

@@ -1,0 +1,4 @@
+model,accuracy,macro_f1,balanced_accuracy,mcc,low_recall,low_n,low_correct,n_test,best_params
+logistic_regression,0.9699624530663329,0.9609697270061538,0.950836216839677,0.9268044899683556,0.9230769230769231,13,12,799,"{""C"": 1.0, ""class_weight"": null}"
+random_forest,0.9749687108886108,0.9779327538575567,0.9741038949516457,0.9383411111668535,1.0,13,13,799,"{""class_weight"": null, ""max_depth"": null, ""min_samples_leaf"": 3}"
+xgboost,0.9712140175219024,0.9499130765317817,0.9503870552745987,0.9296629790397165,0.9230769230769231,13,12,799,"{""learning_rate"": 0.1, ""max_depth"": 2, ""min_child_weight"": 1}"

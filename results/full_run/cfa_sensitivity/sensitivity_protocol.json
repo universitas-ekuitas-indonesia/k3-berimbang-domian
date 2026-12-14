@@ -1,0 +1,80 @@
+{
+  "purpose": "Assess a concrete numerical-choice sensitivity in repaired polychoric 54-item CFA.",
+  "analysis_status": "post_hoc_numerical_sensitivity_only",
+  "primary_analysis": "The eigenvalue floor 1e-6 remains the primary reconstruction. No result is selected by agreement with the original paper.",
+  "rationale": "Both raw 54-item polychoric matrices have negative eigenvalues. The ML discrepancy contains -logdet(R), which can respond strongly to the repair floor even when individual correlations and SRMR change little.",
+  "varied_quantity": "Minimum eigenvalue before unit-diagonal rescaling, following the frozen repair algorithm.",
+  "fixed_quantities": "Input data, split, empirical thresholds, raw polychoric estimates, three-factor simple structure, loading/residual bounds, factor-variance constraints, optimizer and deterministic starts.",
+  "settings": {
+    "eigenvalue_floors": [
+      1e-06,
+      1e-05,
+      0.0001,
+      0.001
+    ],
+    "primary_floor": 1e-06,
+    "subsets": [
+      "development",
+      "validation"
+    ],
+    "items": 54,
+    "factors": 3,
+    "analysis_status": "post_hoc_numerical_sensitivity_only",
+    "source_psychometrics_dir": "/workspace/scratch/da984eef95b1/reproduction_jtiik/results/full_run/psychometrics"
+  },
+  "source_psychometrics_directory": "/workspace/scratch/da984eef95b1/reproduction_jtiik/results/full_run/psychometrics",
+  "primary_settings_sha256": "04e0e00e8192b5a52657790846450189896182c47be8d49c5eaaf87a0c137a97",
+  "psychometrics_module_sha256": "76afd8d30cd3f9c2d95957f8488dc4685ea65f08d6911a0bb91a66c56e81efa3",
+  "sensitivity_module_sha256": "2dcdaefb4aa35179148ea885c41e70dfe16b74b7840402259086bbc0394e47e2",
+  "cfa_settings": {
+    "estimator": "ML_discrepancy_on_polychoric_correlation_not_WLSMV",
+    "factor_variance": 1.0,
+    "cross_loadings": 0.0,
+    "correlated_residuals": false,
+    "positive_loadings": true,
+    "loading_bounds": [
+      1e-06,
+      2.0
+    ],
+    "residual_variance_bounds": [
+      1e-06,
+      5.0
+    ],
+    "latent_partial_z_bounds": [
+      -5.0,
+      5.0
+    ],
+    "start_loadings": [
+      0.6,
+      0.8,
+      0.95
+    ],
+    "start_factor_correlations": [
+      0.5,
+      0.8,
+      0.9
+    ],
+    "optimizer": "L-BFGS-B",
+    "maxiter": 3000,
+    "maxls": 50,
+    "ftol": 1e-11,
+    "gtol": 1e-06,
+    "chi_square_multiplier": "n_minus_1",
+    "srmr": "root_mean_square_lower_triangle_including_diagonal_of_R_minus_standardized_implied_R"
+  },
+  "inferential_limit": "All fit indices remain descriptive ML-on-polychoric indices, not robust ordinal WLSMV test statistics.",
+  "source_files": {
+    "development": {
+      "raw_matrix_sha256": "37be2c8995015ba08657c6802fdd6a201fbdf2b1af9155bd8141c22603375590",
+      "cache_metadata_sha256": "64073ab83a5fc2ea0bf62430af190a2625223c15e32e29f45bab015611218a51",
+      "input_signature": "c1b378c9aeaec7f43a7c32b6746a13c8d4110241d134fd08d6571cd186d7cc4f",
+      "n": 798
+    },
+    "validation": {
+      "raw_matrix_sha256": "588b698dca572f269be6d22d9caae3e2499d191ef352f227555f279d40e4ea38",
+      "cache_metadata_sha256": "ef92d61a0a34c51c259f7469907f76f8edab9933818133290b4386993efafde9",
+      "input_signature": "b8bfadc4b8206b256c831d3149952531de84e1efa8c35cffce383ce88254812d",
+      "n": 799
+    }
+  }
+}

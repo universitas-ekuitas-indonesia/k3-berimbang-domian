@@ -1,0 +1,682 @@
+{
+  "schema_version": "1.0.0",
+  "purpose": "Paper-reported comparison targets, never a training objective or model-selection criterion.",
+  "source": {
+    "filename": "JTIIK_R5_Revisi_Minimal_SD_Terverifikasi.docx",
+    "sha256": "f5581184dcd7782f5d5bb3a65202d7de86dcd352fdf268ae608e3b84b3d592d5",
+    "version_note": "Minimal-revision manuscript after respondent-level SD correction; not a rewritten reanalysis manuscript.",
+    "extraction_date": "2026-12-13"
+  },
+  "comparison_policy": {
+    "exact_integer_fields": [
+      "n",
+      "n_items",
+      "class_counts",
+      "incident_counts",
+      "confusion_counts"
+    ],
+    "reported_three_decimal_half_unit": 0.0005,
+    "reported_two_decimal_half_unit": 0.005,
+    "rule": "Compare raw reconstructed values to reported precision, and also report signed and absolute differences. Tolerances express rounding only, not scientific equivalence.",
+    "no_target_tuning": "No seeds, folds, hyperparameters, threshold choices or numerical CFA settings may be selected to reduce disagreement with these targets.",
+    "interpretation": "Where implementation details are absent in the paper, numerical disagreement is a reconstruction result, not proof that the paper value was fabricated."
+  },
+  "data": {
+    "n_respondents": 1597,
+    "n_items": 54,
+    "missing_item_values": 0,
+    "likert_min": 1,
+    "likert_max": 5,
+    "n_units": 7,
+    "development_n": 798,
+    "validation_n": 799,
+    "class_counts": {
+      "0": 33,
+      "1": 409,
+      "2": 1155
+    },
+    "incident_counts": {
+      "1": 32,
+      "0": 1565
+    },
+    "class_labels": {
+      "0": "Rendah",
+      "1": "Sedang",
+      "2": "Tinggi"
+    },
+    "class_rules": {
+      "0": "mean54 <= 3.50",
+      "1": "3.50 < mean54 <= 4.25",
+      "2": "mean54 > 4.25"
+    },
+    "source": "P032-P035"
+  },
+  "domains": [
+    {
+      "id": "individual",
+      "label": "Keselamatan Individu",
+      "items": [
+        "Q01",
+        "Q02",
+        "Q03",
+        "Q04",
+        "Q05",
+        "Q06",
+        "Q07",
+        "Q08",
+        "Q09",
+        "Q10",
+        "Q11",
+        "Q12",
+        "Q13",
+        "Q14",
+        "Q15",
+        "Q16",
+        "Q17",
+        "Q18",
+        "Q19",
+        "Q20",
+        "Q21",
+        "Q22",
+        "Q23",
+        "Q24",
+        "Q25"
+      ],
+      "quota": 5
+    },
+    {
+      "id": "leadership",
+      "label": "Kepemimpinan Keselamatan",
+      "items": [
+        "Q26",
+        "Q27",
+        "Q28",
+        "Q29",
+        "Q30",
+        "Q31",
+        "Q32",
+        "Q33",
+        "Q34",
+        "Q35",
+        "Q36",
+        "Q37",
+        "Q38",
+        "Q39",
+        "Q40",
+        "Q41",
+        "Q42",
+        "Q43",
+        "Q44",
+        "Q45",
+        "Q46",
+        "Q47",
+        "Q48",
+        "Q49",
+        "Q50"
+      ],
+      "quota": 6
+    },
+    {
+      "id": "system",
+      "label": "Sistem Keselamatan",
+      "items": [
+        "Q51",
+        "Q52",
+        "Q53",
+        "Q54"
+      ],
+      "quota": 4
+    }
+  ],
+  "table_1": [
+    {
+      "id": "individual",
+      "label": "Keselamatan Individu",
+      "n_items": 25,
+      "mean": 4.592,
+      "sd": 0.503,
+      "cronbach_alpha": 0.977,
+      "source": "Table 1",
+      "sd_definition": "Sample SD of per-respondent equal-weight item means; ddof=1"
+    },
+    {
+      "id": "leadership",
+      "label": "Kepemimpinan Keselamatan",
+      "n_items": 25,
+      "mean": 4.566,
+      "sd": 0.546,
+      "cronbach_alpha": 0.987,
+      "source": "Table 1",
+      "sd_definition": "Sample SD of per-respondent equal-weight item means; ddof=1"
+    },
+    {
+      "id": "system",
+      "label": "Sistem Keselamatan",
+      "n_items": 4,
+      "mean": 4.577,
+      "sd": 0.545,
+      "cronbach_alpha": 0.93,
+      "source": "Table 1",
+      "sd_definition": "Sample SD of per-respondent equal-weight item means; ddof=1"
+    },
+    {
+      "id": "all",
+      "label": "Instrumen keseluruhan",
+      "n_items": 54,
+      "mean": 4.579,
+      "sd": 0.506,
+      "cronbach_alpha": 0.99,
+      "source": "Table 1",
+      "sd_definition": "Sample SD of per-respondent equal-weight item means; ddof=1"
+    }
+  ],
+  "table_2": [
+    {
+      "n_items": 54,
+      "split": "development",
+      "n_factors": 1,
+      "cfi": 0.636,
+      "tli": 0.621,
+      "rmsea": 0.183,
+      "srmr": 0.038,
+      "source": "Table 2"
+    },
+    {
+      "n_items": 54,
+      "split": "development",
+      "n_factors": 3,
+      "cfi": 0.686,
+      "tli": 0.673,
+      "rmsea": 0.17,
+      "srmr": 0.03,
+      "source": "Table 2"
+    },
+    {
+      "n_items": 54,
+      "split": "validation",
+      "n_factors": 1,
+      "cfi": 0.643,
+      "tli": 0.629,
+      "rmsea": 0.178,
+      "srmr": 0.049,
+      "source": "Table 2"
+    },
+    {
+      "n_items": 54,
+      "split": "validation",
+      "n_factors": 3,
+      "cfi": 0.72,
+      "tli": 0.708,
+      "rmsea": 0.158,
+      "srmr": 0.027,
+      "source": "Table 2"
+    },
+    {
+      "n_items": 15,
+      "split": "development",
+      "n_factors": 1,
+      "cfi": 0.849,
+      "tli": 0.823,
+      "rmsea": 0.21,
+      "srmr": 0.04,
+      "source": "Table 2"
+    },
+    {
+      "n_items": 15,
+      "split": "development",
+      "n_factors": 3,
+      "cfi": 0.945,
+      "tli": 0.934,
+      "rmsea": 0.129,
+      "srmr": 0.028,
+      "source": "Table 2"
+    },
+    {
+      "n_items": 15,
+      "split": "validation",
+      "n_factors": 1,
+      "cfi": 0.837,
+      "tli": 0.81,
+      "rmsea": 0.214,
+      "srmr": 0.048,
+      "source": "Table 2"
+    },
+    {
+      "n_items": 15,
+      "split": "validation",
+      "n_factors": 3,
+      "cfi": 0.94,
+      "tli": 0.928,
+      "rmsea": 0.131,
+      "srmr": 0.022,
+      "source": "Table 2"
+    }
+  ],
+  "table_3": [
+    {
+      "selector": "balanced_mi",
+      "label": "MI berimbang domain",
+      "macro_f1": {
+        "mean": 0.925,
+        "sd": 0.053
+      },
+      "balanced_accuracy": 0.912,
+      "mcc": 0.901,
+      "recall_low": 0.834,
+      "source": "Table 3",
+      "n_test_folds": 25
+    },
+    {
+      "selector": "l1_logistic",
+      "label": "Logistik L1",
+      "macro_f1": {
+        "mean": 0.906,
+        "sd": 0.049
+      },
+      "balanced_accuracy": 0.881,
+      "mcc": 0.894,
+      "recall_low": 0.744,
+      "source": "Table 3",
+      "n_test_folds": 25
+    },
+    {
+      "selector": "factor_communality",
+      "label": "Komunalitas faktor",
+      "macro_f1": {
+        "mean": 0.903,
+        "sd": 0.04
+      },
+      "balanced_accuracy": 0.887,
+      "mcc": 0.875,
+      "recall_low": 0.781,
+      "source": "Table 3",
+      "n_test_folds": 25
+    },
+    {
+      "selector": "shap_xgboost",
+      "label": "SHAP-XGBoost",
+      "macro_f1": {
+        "mean": 0.901,
+        "sd": 0.059
+      },
+      "balanced_accuracy": 0.88,
+      "mcc": 0.887,
+      "recall_low": 0.75,
+      "source": "Table 3",
+      "n_test_folds": 25
+    },
+    {
+      "selector": "rfe_logistic",
+      "label": "RFE Logistik",
+      "macro_f1": {
+        "mean": 0.9,
+        "sd": 0.041
+      },
+      "balanced_accuracy": 0.878,
+      "mcc": 0.887,
+      "recall_low": 0.743,
+      "source": "Table 3",
+      "n_test_folds": 25
+    },
+    {
+      "selector": "rf_importance",
+      "label": "Importance RF",
+      "macro_f1": {
+        "mean": 0.891,
+        "sd": 0.072
+      },
+      "balanced_accuracy": 0.874,
+      "mcc": 0.876,
+      "recall_low": 0.743,
+      "source": "Table 3",
+      "n_test_folds": 25
+    },
+    {
+      "selector": "unconstrained_mi",
+      "label": "MI tanpa kendala",
+      "macro_f1": {
+        "mean": 0.887,
+        "sd": 0.059
+      },
+      "balanced_accuracy": 0.883,
+      "mcc": 0.856,
+      "recall_low": 0.787,
+      "source": "Table 3",
+      "n_test_folds": 25
+    }
+  ],
+  "table_4": [
+    {
+      "model": "logistic_regression",
+      "label": "Regresi Logistik",
+      "accuracy": {
+        "mean": 0.954,
+        "sd": 0.013
+      },
+      "macro_f1": {
+        "mean": 0.919,
+        "sd": 0.03
+      },
+      "balanced_accuracy": 0.944,
+      "mcc": 0.892,
+      "recall_low": 0.929,
+      "source": "Table 4",
+      "n_outer_folds": 25
+    },
+    {
+      "model": "random_forest",
+      "label": "Random Forest",
+      "accuracy": {
+        "mean": 0.956,
+        "sd": 0.013
+      },
+      "macro_f1": {
+        "mean": 0.921,
+        "sd": 0.048
+      },
+      "balanced_accuracy": 0.917,
+      "mcc": 0.895,
+      "recall_low": 0.847,
+      "source": "Table 4",
+      "n_outer_folds": 25
+    },
+    {
+      "model": "xgboost",
+      "label": "XGBoost",
+      "accuracy": {
+        "mean": 0.954,
+        "sd": 0.011
+      },
+      "macro_f1": {
+        "mean": 0.916,
+        "sd": 0.034
+      },
+      "balanced_accuracy": 0.925,
+      "mcc": 0.89,
+      "recall_low": 0.877,
+      "source": "Table 4",
+      "n_outer_folds": 25
+    }
+  ],
+  "table_5": [
+    {
+      "model": "logistic_regression",
+      "label": "Regresi Logistik",
+      "accuracy": 0.96,
+      "macro_f1": 0.93,
+      "balanced_accuracy": 0.947,
+      "mcc": 0.905,
+      "recall_low": 0.923,
+      "source": "Table 5",
+      "n_validation": 799
+    },
+    {
+      "model": "random_forest",
+      "label": "Random Forest",
+      "accuracy": 0.966,
+      "macro_f1": 0.948,
+      "balanced_accuracy": 0.976,
+      "mcc": 0.92,
+      "recall_low": 1.0,
+      "source": "Table 5",
+      "n_validation": 799
+    },
+    {
+      "model": "xgboost",
+      "label": "XGBoost",
+      "accuracy": 0.95,
+      "macro_f1": 0.924,
+      "balanced_accuracy": 0.97,
+      "mcc": 0.886,
+      "recall_low": 1.0,
+      "source": "Table 5",
+      "n_validation": 799
+    }
+  ],
+  "table_6": [
+    {
+      "class_id": 0,
+      "label": "Rendah",
+      "n": 33,
+      "incidents": 4,
+      "prevalence_percent": 12.1,
+      "source": "Table 6"
+    },
+    {
+      "class_id": 1,
+      "label": "Sedang",
+      "n": 409,
+      "incidents": 8,
+      "prevalence_percent": 2.0,
+      "source": "Table 6"
+    },
+    {
+      "class_id": 2,
+      "label": "Tinggi",
+      "n": 1155,
+      "incidents": 20,
+      "prevalence_percent": 1.7,
+      "source": "Table 6"
+    }
+  ],
+  "measurement_diagnostics": {
+    "cronbach_alpha_all": 0.99,
+    "kmo_all": 0.992,
+    "bartlett_chi_square": 103157.82,
+    "bartlett_df": 1431,
+    "bartlett_p_upper_bound": 0.001,
+    "pca_first_explained_variance_percent": 66.4,
+    "pca_n_eigenvalues_gt_one": 3,
+    "pca_first_three_explained_variance_percent": 72.98,
+    "mean54": 4.579,
+    "sd_mean54": 0.506,
+    "ceiling_mean54_exactly5_percent": 26.05,
+    "ceiling_mean54_at_least4_8_percent": 49.22,
+    "source": "P046",
+    "cfa_latent_correlation_approximate_range": [
+      0.87,
+      0.94
+    ],
+    "cfa_latent_correlation_source": "P049"
+  },
+  "locked_panel": {
+    "items_ordered_as_reported": [
+      "Q20",
+      "Q25",
+      "Q19",
+      "Q24",
+      "Q10",
+      "Q36",
+      "Q40",
+      "Q35",
+      "Q27",
+      "Q46",
+      "Q43",
+      "Q52",
+      "Q54",
+      "Q53",
+      "Q51"
+    ],
+    "items_sorted": [
+      "Q10",
+      "Q19",
+      "Q20",
+      "Q24",
+      "Q25",
+      "Q27",
+      "Q35",
+      "Q36",
+      "Q40",
+      "Q43",
+      "Q46",
+      "Q51",
+      "Q52",
+      "Q53",
+      "Q54"
+    ],
+    "source": "P063",
+    "selection": "balanced_mi",
+    "quota": [
+      5,
+      6,
+      4
+    ],
+    "status": "Paper-reported panel; freshly selected development panel must be reported separately if different."
+  },
+  "nested_oof_random_forest": {
+    "aggregation": "Majority of five outer-test predictions per respondent",
+    "class_order": [
+      0,
+      1,
+      2
+    ],
+    "matrix_rows_actual_columns_predicted": [
+      [
+        29,
+        4,
+        0
+      ],
+      [
+        2,
+        384,
+        23
+      ],
+      [
+        0,
+        37,
+        1118
+      ]
+    ],
+    "n": 1597,
+    "macro_f1": 0.934,
+    "recall_low": 0.879,
+    "low_correct": 29,
+    "low_n": 33,
+    "source": "P057 and Figure 3; matrix visually checked"
+  },
+  "leave_one_unit_out_random_forest": {
+    "n_units": 7,
+    "accuracy": 0.94,
+    "macro_f1": 0.895,
+    "balanced_accuracy": 0.907,
+    "mcc": 0.858,
+    "recall_low": 0.848,
+    "aggregation": "Pooled held-unit predictions",
+    "source": "P065"
+  },
+  "shap": {
+    "model": "xgboost",
+    "summary": "Mean absolute SHAP",
+    "top5": [
+      "Q46",
+      "Q35",
+      "Q20",
+      "Q27",
+      "Q40"
+    ],
+    "all15_ordered": [
+      "Q46",
+      "Q35",
+      "Q20",
+      "Q27",
+      "Q40",
+      "Q25",
+      "Q43",
+      "Q10",
+      "Q52",
+      "Q54",
+      "Q19",
+      "Q36",
+      "Q24",
+      "Q53",
+      "Q51"
+    ],
+    "source": "P067 and Figure 4; full rank visually checked",
+    "numeric_bar_values": null,
+    "numeric_bar_values_note": "Exact numerical SHAP values are not reported in text; no approximate digitization used."
+  },
+  "external_criterion": {
+    "fisher_low_vs_medium_high": {
+      "table_rows_low_other_columns_incident_no_incident": [
+        [
+          4,
+          29
+        ],
+        [
+          28,
+          1536
+        ]
+      ],
+      "odds_ratio": 7.57,
+      "ci95_wald": [
+        2.49,
+        22.96
+      ],
+      "p_two_sided": 0.0036,
+      "source": "P070 and Table 6"
+    },
+    "logistic_univariate_full54_per_sd": {
+      "odds_ratio": 0.741,
+      "ci95": [
+        0.584,
+        0.941
+      ],
+      "p": 0.0138,
+      "source": "P070"
+    },
+    "logistic_univariate_panel15_per_sd": {
+      "odds_ratio": 0.741,
+      "ci95": [
+        0.578,
+        0.951
+      ],
+      "p": 0.0183,
+      "source": "P070",
+      "panel_items": [
+        "Q20",
+        "Q25",
+        "Q19",
+        "Q24",
+        "Q10",
+        "Q36",
+        "Q40",
+        "Q35",
+        "Q27",
+        "Q46",
+        "Q43",
+        "Q52",
+        "Q54",
+        "Q53",
+        "Q51"
+      ]
+    },
+    "interpretation": "Retrospective 2023 incident self-report compared with survey 2024; no prospective prediction claim."
+  },
+  "software_reported": {
+    "python": "3.13.5",
+    "scikit_learn": "1.8.0",
+    "xgboost": "3.1.3",
+    "shap": "0.50.0",
+    "scipy": "1.17.0",
+    "statsmodels": "0.14.6",
+    "pytorch": "2.10.0+cpu",
+    "seed": 20261001,
+    "source": "P042"
+  },
+  "legacy_sd_before_correction": {
+    "individual": 0.632,
+    "leadership": 0.628,
+    "system": 0.6,
+    "all": 0.628,
+    "note": "Historical table values match pooled item-response SD. These are retained only for provenance; corrected Table1 above is the current paper target."
+  },
+  "limitations_reported": [
+    "Label derived from the same 54 predictors",
+    "Only33 Low respondents",
+    "Single organization",
+    "CFA is ML discrepancy on positive-definite polychoric matrices, not robust WLSMV",
+    "Retrospective self-reported incidents",
+    "SHAP is model attribution, not causal evidence",
+    "Panel not established as a fully validated psychometric replacement"
+  ]
+}

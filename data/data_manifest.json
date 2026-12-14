@@ -1,0 +1,18 @@
+{
+  "source_data_filename": "02_data_bersih.xlsx",
+  "source_data_sha256": "7b9526303dfba6337a41d6debd866cc7c62463aacb0f2fbb6a027e205c9c5293",
+  "source_dictionary_filename": "01_kamus_variabel.xlsx",
+  "source_dictionary_sha256": "e8c205c54154a24011b71a6402d66c09fce1fd58df665fd69d353eed39d559c0",
+  "analysis_input_sha256": "d4284495126c274154ce386ea573b3c3c768afcd878e5d3e51b476d951d8ca95",
+  "n_rows": 1597,
+  "n_items": 54,
+  "unit_mapping": "Sorted stripped original unit labels mapped to A..G; original labels omitted.",
+  "row_order": "Original Excel order, row_id=1..1597. No resorting or random shuffling during export.",
+  "incident_coding": {
+    "Tidak pernah": 0,
+    "Pernah": 1
+  },
+  "scoring": "Equal-weight arithmetic mean of stored clean item values; no additional reverse scoring.",
+  "excluded_columns": "Timestamp, free-text responses, original site labels and demographics.",
+  "dataset_access": "Analytical records provided privately for this reproduction, not a public data release."
+}

@@ -1,0 +1,5 @@
+subset,instrument,method,eigenvalue_floor_before_rescaling,minimum_eigenvalue_before,minimum_eigenvalue_after,eigenvalues_modified,frobenius_change,maximum_absolute_change,condition_number_after
+development,54_items,eigenvalue_floor_then_diagonal_rescaling,1e-06,-0.018885967188135462,9.985805104514875e-07,2,0.03681910484106836,0.004077863115390823,42560312.77787802
+development,15_items,eigenvalue_floor_then_diagonal_rescaling,1e-06,0.03339835111087286,0.033398351110872776,0,0.0,0.0,375.4976991397
+validation,54_items,eigenvalue_floor_then_diagonal_rescaling,1e-06,-0.015629361149274257,9.974503103759185e-07,2,0.034828954248144285,0.0063293536773306736,42110210.35165335
+validation,15_items,eigenvalue_floor_then_diagonal_rescaling,1e-06,0.040191991538478626,0.040191991538478584,0,0.0,0.0,305.5978767902287

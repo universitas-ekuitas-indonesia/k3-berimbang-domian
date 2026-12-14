@@ -1,0 +1,16 @@
+{
+  "status": "supplementary diagnostic, not a tuned model",
+  "panel": "same development-selected 15 items",
+  "validation_metrics": {
+    "accuracy": 0.9762202753441802,
+    "macro_f1": 0.9672671645083316,
+    "balanced_accuracy": 0.9798099103894952,
+    "mcc": 0.9420339577897703,
+    "low_recall": 1.0,
+    "low_n": 13,
+    "low_correct": 13,
+    "n_test": 799
+  },
+  "full54_mean_classification_is_exact_by_definition": true,
+  "note": "The target is derived from the same questionnaire. This diagnostic does not establish external accident prediction."
+}
