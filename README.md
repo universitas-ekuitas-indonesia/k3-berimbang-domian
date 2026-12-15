@@ -1,6 +1,10 @@
-# Materi tambahan reproduksi untuk editor dan reviewer JTIIK — Article 12194
+# Pendekatan Explainable Machine Learning untuk Pemprofilan Budaya Keselamatan Kerja dengan Reduksi Item Berimbang Domain
+Penulis: Patah Herwanto, Sussy Susanti, Harmansyah Nasution, dan Ade Supriatna
+Afiliasi: Universitas Ekuitas Indonesia
 
-Run: `JTIIK_REANALYSIS_20261213_V1`. Materi ini mendampingi naskah R8. Ini adalah implementasi ulang pada dataset penelitian yang sama, bukan pemulihan kode historis. Hasil analisis ulang diadopsi secara konsisten dalam naskah. Konfigurasi utama dibekukan sebelum evaluasi ulang; target angka lama bukan sasaran tuning.
+Penelitian ini mengembangkan pendekatan *Explainable Machine Learning* untuk pemprofilan budaya keselamatan kerja melalui reduksi instrumen survei dari 54 menjadi 15 item dengan tetap mempertahankan representasi tiga domain, yaitu Keselamatan Individu, Kepemimpinan Keselamatan, dan Sistem Keselamatan. Menggunakan dataset 1.597 responden, penelitian ini mengintegrasikan seleksi fitur berbasis *domain-balanced mutual information*, algoritma Logistic Regression, Random Forest, dan XGBoost, serta evaluasi melalui *repeated nested cross-validation*, validasi panel terkunci, dan *leave-one-unit-out*. Interpretasi model menggunakan SHAP, sedangkan analisis faktor konfirmatori (CFA) dan riwayat insiden digunakan untuk mengevaluasi struktur pengukuran dan keterkaitan dengan kriteria eksternal. Hasil penelitian mendukung penggunaan panel ringkas sebagai perangkat skrining awal budaya keselamatan kerja, tanpa dimaksudkan sebagai pengganti instrumen psikometrik penuh atau prediktor kecelakaan prospektif. Repositori ini menyediakan kode sumber, konfigurasi eksperimen, hiperparameter, hasil analisis, serta dokumentasi reproduksi untuk mendukung transparansi, verifikasi ilmiah, dan keterulangan penelitian dengan tetap memperhatikan kerahasiaan data responden.
+
+Run: `JTIIK_REANALYSIS_20261213_V1`. Materi ini adalah implementasi ulang pada dataset penelitian yang sama, bukan pemulihan kode historis. Hasil analisis ulang diadopsi secara konsisten dalam naskah. Konfigurasi utama dibekukan sebelum evaluasi ulang; target angka lama bukan sasaran tuning.
 
 ## Isi
 - `src/`, `run_reproduction.py`, `tests/`: kode implementasi dan pengujian.
