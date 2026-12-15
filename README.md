@@ -15,7 +15,7 @@ Run: `JTIIK_REANALYSIS_20261213_V1`. Materi ini adalah implementasi ulang pada d
 Data respons asli tingkat individu, urutan keanggotaan split, prediksi individual, tensor SHAP individual, cache, serta model serialisasi tidak disertakan. Nama unit asli dan demografi juga tidak disertakan. Data lengkap hanya dapat diakses sesuai izin penelitian, persetujuan pemilik data dan ketentuan kerahasiaan; tidak ada izin publik yang diasumsikan. Paket ini memungkinkan pemeriksaan kode, konfigurasi dan keluaran agregat yang sudah diarsipkan, tetapi **tidak memungkinkan reproduksi empiris penuh tanpa data berizin**. Data yang diminta adalah `analysis_input.csv` dengan hash yang tercatat pada `data/data_manifest.json`.
 
 ## Pemeriksaan integritas arsip
-Ekstrak ZIP. Dari direktori yang memuat file ini, jalankan `python tools/verify_package.py`. Ini memeriksa checksum file yang disertakan, bukan menjalankan ulang eksperimen.
+Clone dari direktori yang memuat file ini, jalankan `python tools/verify_package.py`. Ini memeriksa checksum file yang disertakan, bukan menjalankan ulang eksperimen.
 
 ## Eksekusi dengan akses data berizin
 Lingkungan referensi Python 3.13.5 Linux CPU. Setelah akses disetujui, letakkan salinan tepat `analysis_input.csv` pada folder `data/`, tanpa mengubah manifest. Alternatif: gunakan sumber Excel yang berizin dan cocok checksum dengan `python run_reproduction.py --prepare-from-excel /path/02_data_bersih.xlsx --dictionary /path/01_kamus_variabel.xlsx`. Gunakan lingkungan terisolasi dan jangan menyebarkan hasil tingkat individu.
